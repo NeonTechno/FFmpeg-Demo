@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Manim
+media/
+*.mp4
+*.png
+*.jpg
+*.jpeg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Audio (large files - consider using Git LFS)
+# Uncomment if you don't want to track audio files
+# media/audio/*.mp3
+
+# Environment
+.env
+venv/
+env/
+ENV/
+
+# Logs
+*.log
